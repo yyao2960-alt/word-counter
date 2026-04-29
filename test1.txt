@@ -1,0 +1,5 @@
+Bonjour tout le monde
+Ceci est un fichier de test
+Java est un langage orienté objet
+Le comptage de mots est utile en traitement du texte
+Fin du fichier

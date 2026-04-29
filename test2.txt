@@ -1,0 +1,10 @@
+L'informatique est une discipline scientifique et technique
+Elle regroupe des théories et des méthodes pour le traitement automatique de l'information
+Les langages de programmation permettent d'écrire des instructions compréhensibles par un ordinateur
+Java Python et C++ sont parmi les langages les plus utilisés dans le monde
+Le développement logiciel nécessite rigueur méthode et créativité
+Les algorithmes sont au coeur de tout programme informatique
+Un bon développeur sait lire écrire et tester son code
+La documentation est essentielle pour maintenir un projet à long terme
+Les structures de données comme les tableaux les listes et les arbres sont fondamentales
+Travailler en équipe et utiliser des outils comme Git facilite la collaboration

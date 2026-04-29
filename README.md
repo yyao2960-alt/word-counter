@@ -45,7 +45,7 @@ word-counter/
 
 **1. Cloner le dépôt**
 ```bash
-git clone https://github.com/VOTRE_USERNAME/word-counter.git
+git clone https://github.com/yyao2960-alt/word-counter.git
 cd word-counter
 ```
 
